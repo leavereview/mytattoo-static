@@ -28,8 +28,16 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      # PostHog.astro renders nothing when either value is missing, so a build without them silently drops website
+      # analytics (it did from 16 Nov to 9 Dec 2026, mytattoo #435 and #448). Both are repository variables, not
+      # secrets: the phc_ token is public and ships in the page. Fail the deploy if one is missing.
       - name: Build site
-        run: npm run build
+        run: |
+          test -n "$PUBLIC_POSTHOG_KEY" && test -n "$PUBLIC_POSTHOG_HOST" || { echo "::error::PUBLIC_POSTHOG_KEY or PUBLIC_POSTHOG_HOST repository variable is missing"; exit 1; }
+          npm run build
+        env:
+          PUBLIC_POSTHOG_KEY: ${{ vars.PUBLIC_POSTHOG_KEY }}
+          PUBLIC_POSTHOG_HOST: ${{ vars.PUBLIC_POSTHOG_HOST }}
 
       - name: Deploy to server
         uses: easingthemes/ssh-deploy@main
