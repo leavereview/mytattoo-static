@@ -48,7 +48,7 @@ If you want the full feature grid, see our [tattoo software comparison](/tattoo-
 | Vagaro | From £20 for one calendar | None stated | Small multi-artist studios |
 | Booksy | £40 for one staff member | 30% of a Boost client's first visit, minimum £5 | Studios that rely on marketplace discovery |
 
-Fresha and Booksy prices are before VAT. Card processing is charged on top by every platform, MyTattoo included (Stripe's standard fees on deposits). Prices change, so check the vendor's own page before you commit.
+Fresha and Booksy prices are before VAT. Card processing is charged on top by every other platform. MyTattoo covers Stripe's card fee while it is free; on the paid plan, Stripe's fee (1.5% + 20p on UK cards) will come off each deposit. Prices change, so check the vendor's own page before you commit.
 
 The commission column matters more than the subscription for tattoo work. A Booksy Boost fee of 30% on a £400 first session is £120, which is three months of the subscription on one booking. Those models were built for £25 haircuts. If your clients come from Instagram and word of mouth, you are paying for discovery you do not use. We have written up that maths in detail on our [Booksy alternative](/booksy-alternative/) page.
 
@@ -89,7 +89,7 @@ For a deeper look at the client side, see the [benefits of a tattoo booking app]
 
 MyTattoo turns your Instagram bio link into a booking page. The client fills in a request with their idea, placement, size and reference images, without creating an account. You review it, set the session length, deposit and the times you can offer, and send it back. The client picks a time and pays the deposit, and only then does the appointment go on your calendar.
 
-- **Deposits go to your own Stripe account.** We take no commission and no per-booking fee; Stripe's standard processing fee applies. You can also record a cash deposit.
+- **Deposits go to your own Stripe account.** We take no commission and no per-booking fee. While MyTattoo is free we cover Stripe's card fee; on the paid plan, Stripe's fee (1.5% + 20p on UK cards) will come off each deposit. You can also record a cash deposit.
 - **Digital consent forms.** The form goes out with the booking confirmation, or the client signs in the studio from a QR code. It covers date of birth, address, UK health questions and the ID you checked, and health flags show on the session.
 - **Email reminders.** Clients get an email 48 hours before their appointment, and a reminder before an offered time runs out.
 - **Client records and a waitlist** for people you cannot fit in yet.
