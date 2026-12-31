@@ -116,7 +116,7 @@ Annual billing typically saves 15-20% over monthly. Wait until you're confident 
 
 ## Red Flags to Watch Out For
 
-- **Per-booking fees**: These add up quickly and eat into your margins as bookings grow. Flat monthly pricing is more predictable and scalable.
+- **Percentage fees**: A percentage of each booking costs you more the bigger the tattoo. A flat fee for each payment or a flat monthly price is easier to plan for.
 - **Long-term contracts**: You should be able to leave if it's not working. Month-to-month flexibility matters.
 - **No mobile access**: Artists and studio managers need to check availability and manage bookings on the go. A mobile-unfriendly platform creates friction.
 - **Complex setup**: If it takes weeks to configure, your team won't adopt it. Good software should be operational within a day.

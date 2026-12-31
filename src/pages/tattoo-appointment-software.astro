@@ -10,7 +10,7 @@ const comparisonData = [
   { label: 'Deposit taken before the slot is confirmed', values: [true, 'Sometimes', false], highlight: true },
   { label: 'Reference images attached at booking', values: [true, false, false], highlight: true },
   { label: 'Placement, size and budget captured up front', values: [true, false, false] },
-  { label: 'Platform commission on your deposit', values: ['£0', '20–30%', 'n/a'], highlight: true },
+  { label: 'What the platform takes', values: ['Flat £1.50 per card payment', '20–30% of a new client', 'n/a'], highlight: true },
   { label: 'Works from an Instagram bio link', values: [true, true, false] },
   { label: 'Client can cancel or ask to reschedule online', values: [true, true, false] },
   { label: '48-hour reminder email to the client', values: [true, true, false] },
@@ -27,7 +27,7 @@ const faqItems = [
   {
     question: 'What is the best app for booking tattoo appointments?',
     answer:
-      'It depends on whether you want a marketplace or a booking system. Marketplace apps such as Booksy put you in front of new clients but take a commission on those bookings — Booksy\'s Boost takes 30% of a new client\'s first booking. A dedicated booking system such as MyTattoo takes no commission and no platform fee on your deposits, but it will not find you clients; that is still Instagram\'s job. If you already have the following and just need the admin to stop, a booking system is the cheaper answer.',
+      'It depends on whether you want a marketplace or a booking system. Marketplace apps such as Booksy put you in front of new clients but take a commission on those bookings — Booksy\'s Boost takes 30% of a new client\'s first booking. A dedicated booking system such as MyTattoo takes a flat £1.50 for each card payment and no percentage, but it will not find you clients; that is still Instagram\'s job. If you already have the following and just need the admin to stop, a booking system is the cheaper answer.',
     links: [{ text: 'Booksy alternative, with the maths', url: '/booksy-alternative/' }],
   },
   {
@@ -51,7 +51,7 @@ const faqItems = [
   {
     question: 'How much does tattoo appointment software cost?',
     answer:
-      'The two models are a subscription or a commission. Subscription tools generally run from roughly £20 to £40 per month. Commission-based marketplaces charge nothing monthly but take a percentage of bookings — which is cheap on a £25 haircut and expensive on a £400 tattoo session. MyTattoo charges no platform fee and takes no commission on deposits; artists connect their own Stripe account and the deposit goes straight to them.',
+      'The two usual models are a subscription or a commission. Subscription tools generally run from roughly £20 to £40 per month. Commission-based marketplaces charge nothing monthly but take a percentage of bookings — which is cheap on a £25 haircut and expensive on a £400 tattoo session. MyTattoo is free to join and takes a flat £1.50 for each card payment, or nothing per payment on Pro at £15 a month; artists connect their own Stripe account and the deposit goes straight to them.',
     links: [{ text: 'Pricing', url: '/pricing/' }],
   },
   {
@@ -76,7 +76,7 @@ const schemaMarkup = {
 
 <BaseLayout
   title="Tattoo Appointment Software: Manage Bookings Online"
-  description="Take tattoo appointments online with an intake form, reference images and a deposit before the slot is held. No commission on your deposits."
+  description="Take tattoo appointments online with an intake form, reference images and a deposit before the slot is held. A flat fee, not a percentage."
 >
   <script type="application/ld+json" set:html={JSON.stringify(schemaMarkup)} />
 
@@ -105,7 +105,7 @@ const schemaMarkup = {
   </section>
 
   <FeaturedAnswer question="What is tattoo appointment software?">
-    Tattoo appointment software manages the full path from enquiry to confirmed booking: a public booking page, an intake form capturing the design idea, placement, size, budget and reference images, a deposit collected before the slot is held, and a calendar that prevents double-bookings. It differs from generic appointment software because a tattoo appointment is not a fixed slot — it is a variable-length session that cannot be priced or scheduled until the brief exists. MyTattoo takes no platform fee and no commission on deposits.
+    Tattoo appointment software manages the full path from enquiry to confirmed booking: a public booking page, an intake form capturing the design idea, placement, size, budget and reference images, a deposit collected before the slot is held, and a calendar that prevents double-bookings. It differs from generic appointment software because a tattoo appointment is not a fixed slot — it is a variable-length session that cannot be priced or scheduled until the brief exists. MyTattoo takes a flat £1.50 for each card payment, not a percentage.
   </FeaturedAnswer>
 
   <section class="section bg-white" id="how-it-works">
@@ -174,7 +174,7 @@ const schemaMarkup = {
     <div class="container-custom">
       <h2 class="text-3xl font-bold mb-3">Take Appointments Without the DM Backlog</h2>
       <p class="text-white/80 text-lg mb-8 max-w-xl mx-auto">
-        No platform fee. No commission on your deposits. Connect your own Stripe account and the money goes straight to you.
+        Free to join. A flat £1.50 for each card payment, not a percentage. Connect your own Stripe account and the money goes straight to you.
       </p>
       <a href="https://app.mytattoo.software/signin" class="inline-block bg-brand-red text-white px-10 py-4 rounded-xl font-semibold text-lg hover:bg-red-700 transition-colors">
         Get started &rarr;

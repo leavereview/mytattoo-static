@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 ---
 
-<BaseLayout title="Pricing: Free Until 31 March 2027" description="Deposit-secured booking for independent tattoo artists. Free until 31 March 2027 — no platform fee, no per-booking fees, no subscription. Connect Stripe and keep every deposit.">
+<BaseLayout title="Pricing: Free to Join, £1.50 per Card Payment" description="Deposit-secured booking for independent tattoo artists. Free to join. A flat £1.50 for each card payment, or Pro at £15 a month. Clients pay nothing extra.">
   <!-- Breadcrumbs -->
   <div class="bg-gray-100 py-3">
     <div class="container-custom">
@@ -30,14 +30,17 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
   <section class="section bg-white">
     <div class="container-custom">
       <div class="max-w-2xl mx-auto text-center">
-        <h2 class="text-2xl md:text-3xl font-bold text-brand-navy mb-4">No platform fee. Keep every deposit.</h2>
+        <h2 class="text-2xl md:text-3xl font-bold text-brand-navy mb-4">Free to join. A flat £1.50 for each card payment.</h2>
         <p class="text-lg text-gray-600 mb-6">
-          MyTattoo is free while we're in early access, until <strong>31 March 2027</strong> — no platform fee, no per-booking fee, and no subscription. Connect your own Stripe, set your deposit, and it lands straight in your account (while MyTattoo is free we cover Stripe's card fee; on the paid plan, Stripe's fee of 1.5% + 20p on UK cards will come off each deposit). <a href="/contact/" class="text-brand-red hover:underline">Get in touch</a> if you've any questions.
+          MyTattoo is free to join. It takes <strong>£1.50 from each card payment</strong> through MyTattoo ($2 in the US, €2 in the eurozone): each deposit, and each balance paid online. Or choose <strong>Pro at £15 a month</strong> ($19, €19) with no MyTattoo fee per payment. Stripe's card fee is separate: 1.5% + 20p on standard UK cards. Clients pay the price you quote and nothing extra. Cash and your own card reader are free. <a href="/contact/" class="text-brand-red hover:underline">Get in touch</a> if you've any questions.
+        </p>
+        <p class="text-lg text-gray-600 mb-6">
+          Card payments through MyTattoo are open to artists in the UK and the US for now. In the UK, the £1.50 fee starts on 5 April 2027: until then MyTattoo takes no fee and pays Stripe's card fee.
         </p>
         <p class="text-lg text-gray-600 mb-8">
           Marketplaces take a cut of new clients: on prices checked in November 2026, Booksy Boost takes 30% of a new
           client's first visit and Fresha takes 20% of a new marketplace client. On a £400 tattoo that's £80 to £120 out of your pocket.
-          MyTattoo takes <strong>nothing</strong>. Your client pays you for the tattoo; we never touch it.
+          With MyTattoo, the same tattoo paid by card as a deposit and a balance costs you <strong>£3</strong>: a flat £1.50 for each payment, not a percentage.
         </p>
         <div class="card border-2 border-brand-red text-left max-w-md mx-auto mb-8">
           <h3 class="text-xl font-bold text-brand-navy mb-4">What's included</h3>
@@ -47,19 +50,18 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
             <li>✓ Deposit collection via Stripe</li>
             <li>✓ Deposit-gated calendar — no booking without a paid deposit</li>
             <li>✓ Email notifications on request, offer, and paid deposit</li>
-            <li>✓ £0 platform fee — you keep your deposit</li>
-            <li>✓ Free until 31 March 2027 — the date, up front</li>
+            <li>✓ A flat £1.50 for each card payment, or no MyTattoo fee per payment on Pro</li>
+            <li>✓ Free to join, with no monthly price unless you choose Pro</li>
           </ul>
         </div>
         <a href="https://app.mytattoo.software/signin" class="btn-primary text-lg px-8 py-4">Get started</a>
 
         <p class="mt-8 text-sm text-gray-500 max-w-lg mx-auto">
-          <strong class="text-brand-navy">Why is it free?</strong> Because it's early. We want artists using MyTattoo
-          and telling us what's wrong with it — that's worth more to us right now than your subscription. It's free
-          until <strong class="text-brand-navy">31 March 2027</strong>, and we're naming the date rather than
-          springing it on you. After that we'll introduce a flat monthly plan, with
-          <a href="/terms/" class="text-brand-red hover:underline">at least 90 days' notice</a> before any charge —
-          and we'll never charge you without you opting in.
+          <strong class="text-brand-navy">Which one costs less?</strong> In pounds, Pro costs less from 11 card payments
+          a month. Pro starts only if you choose it. You can cancel at any time and keep it to the end of the month
+          you've paid for. We'll give you
+          <a href="https://app.mytattoo.software/terms/platform" class="text-brand-red hover:underline">at least 90 days' notice</a>
+          before we raise the fee or the price of Pro, and we'll never charge you without your agreement.
         </p>
 
         <p class="mt-6 text-sm text-gray-500">

@@ -9,13 +9,13 @@ tags: ["Software"]
 author: "John Powell"
 faqs:
   - question: "What is the best tattoo booking software?"
-    answer: "It depends on how you work. For a solo artist whose clients come from Instagram and who wants nothing taken from deposits, MyTattoo.Software is free until 31 March 2027 with no commission. For a multi-artist studio that needs staff calendars, Vagaro (from £20/month) or Booksy (£40/month per staff member in the UK) are more complete. For free general-purpose booking from a large vendor, Square Appointments has a £0 plan for a single location."
+    answer: "It depends on how you work. For a solo artist whose clients come from Instagram and who wants no monthly price, MyTattoo.Software is free to join and takes a flat £1.50 for each card payment. For a multi-artist studio that needs staff calendars, Vagaro (from £20/month) or Booksy (£40/month per staff member in the UK) are more complete. For free general-purpose booking from a large vendor, Square Appointments has a £0 plan for a single location."
   - question: "What are the benefits of tattoo booking software?"
     answer: "Fewer no-shows, because a deposit is taken before the time is held. Less admin, because size, placement, budget and reference images arrive in one request instead of across a dozen DMs. Bookings that come in overnight and at weekends. Consent forms and client history in one place. And clients get a clear, professional way to book that works on a phone."
   - question: "How much does tattoo booking software cost in the UK?"
-    answer: "On prices checked in November 2026: Square Appointments has a £0 plan (Plus is £29/month), Fresha's Independent plan is £14.95/month, Vagaro starts at £20/month for one calendar and Booksy is £40/month for one staff member, plus VAT. MyTattoo.Software is free until 31 March 2027. Marketplace commissions often cost more than the subscription: Booksy Boost takes 30% of a new client's first visit (minimum £5) and Fresha takes 20% of a new marketplace client (minimum £4)."
+    answer: "On prices checked in November 2026: Square Appointments has a £0 plan (Plus is £29/month), Fresha's Independent plan is £14.95/month, Vagaro starts at £20/month for one calendar and Booksy is £40/month for one staff member, plus VAT. MyTattoo.Software is free to join, with £1.50 for each card payment or £15/month on Pro. Marketplace commissions often cost more than the subscription: Booksy Boost takes 30% of a new client's first visit (minimum £5) and Fresha takes 20% of a new marketplace client (minimum £4)."
   - question: "Is there free tattoo studio software?"
-    answer: "Yes. MyTattoo.Software is free during early access, until 31 March 2027, with no subscription and no commission on deposits; paid plans will follow with 90 days' notice. Square Appointments has a permanent £0 plan for a single location. Most other platforms offer a trial rather than a free plan."
+    answer: "Yes. MyTattoo.Software is free to join, with no monthly price unless you choose Pro at £15 a month. It takes a flat £1.50 for each card payment, or nothing per payment on Pro. Square Appointments has a permanent £0 plan for a single location. Most other platforms offer a trial rather than a free plan."
   - question: "What features should tattoo booking software have?"
     answer: "In order of importance for most artists: a deposit taken at booking, reference image upload with the request, booking without the client creating an account, sessions of any length rather than fixed 30-minute slots, digital consent forms kept with the client record, and automatic reminders. Marketing tools, loyalty schemes and retail stock are secondary for most tattoo businesses."
   - question: "Does MyTattoo.Software work for a multi-artist studio?"
@@ -30,7 +30,7 @@ We make MyTattoo.Software, so weigh our entry accordingly. We have tried to be s
 
 ## The short answer
 
-- **Solo artist, clients come from Instagram, wants nothing taken from deposits:** MyTattoo.Software, free until 31 March 2027.
+- **Solo artist, clients come from Instagram, wants no monthly price:** MyTattoo.Software, free to join with a flat £1.50 for each card payment.
 - **Solo artist who wants free software from a large, established vendor:** Square Appointments on its £0 plan.
 - **Small multi-artist studio:** Vagaro, once you have priced the add-ons you need.
 - **Studio that relies on being discovered through a marketplace:** Booksy, accepting the 30% first-visit Boost fee as a cost of sale.
@@ -42,13 +42,13 @@ If you want the full feature grid, see our [tattoo software comparison](/tattoo-
 
 | Platform | Monthly price | Marketplace commission | Best for |
 |----------|---------------|------------------------|----------|
-| MyTattoo.Software | Free until 31 March 2027 | None | Solo artists, tattoo-specific workflow |
+| MyTattoo.Software | Free to join; Pro £15 | None; flat £1.50 for each card payment, £0 on Pro | Solo artists, tattoo-specific workflow |
 | Square Appointments | £0 plan; Plus £29, Premium £69 per location | None | Free general booking from a big vendor |
 | Fresha | £14.95 Independent; £9.95 per team member on Team | 20% of a new marketplace client's first booking, minimum £4 | Marketplace exposure at a lower take |
 | Vagaro | From £20 for one calendar | None stated | Small multi-artist studios |
 | Booksy | £40 for one staff member | 30% of a Boost client's first visit, minimum £5 | Studios that rely on marketplace discovery |
 
-Fresha and Booksy prices are before VAT. Card processing is charged on top by every other platform. MyTattoo covers Stripe's card fee while it is free; on the paid plan, Stripe's fee (1.5% + 20p on UK cards) will come off each deposit. Prices change, so check the vendor's own page before you commit.
+Fresha and Booksy prices are before VAT. Card processing is charged on top on every platform. With MyTattoo it is Stripe's card fee: 1.5% + 20p on standard UK cards. Prices change, so check the vendor's own page before you commit.
 
 The commission column matters more than the subscription for tattoo work. A Booksy Boost fee of 30% on a £400 first session is £120, which is three months of the subscription on one booking. Those models were built for £25 haircuts. If your clients come from Instagram and word of mouth, you are paying for discovery you do not use. We have written up that maths in detail on our [Booksy alternative](/booksy-alternative/) page.
 
@@ -85,15 +85,15 @@ For a deeper look at the client side, see the [benefits of a tattoo booking app]
 
 ## The platforms, reviewed
 
-### MyTattoo.Software: best for solo artists who want nothing taken
+### MyTattoo.Software: best for solo artists who want a flat fee, not a percentage
 
 MyTattoo turns your Instagram bio link into a booking page. The client fills in a request with their idea, placement, size and reference images, without creating an account. You review it, set the session length, deposit and the times you can offer, and send it back. The client picks a time and pays the deposit, and only then does the appointment go on your calendar.
 
-- **Deposits go to your own Stripe account.** We take no commission and no per-booking fee. While MyTattoo is free we cover Stripe's card fee; on the paid plan, Stripe's fee (1.5% + 20p on UK cards) will come off each deposit. You can also record a cash deposit.
+- **Deposits go to your own Stripe account.** MyTattoo takes a flat £1.50 for each card payment, or nothing per payment on Pro. Stripe's card fee is separate. You can also record a cash deposit.
 - **Digital consent forms.** The form goes out with the booking confirmation, or the client signs in the studio from a QR code. It covers date of birth, address, UK health questions and the ID you checked, and health flags show on the session.
 - **Email reminders.** Clients get an email 48 hours before their appointment, and a reminder before an offered time runs out.
 - **Client records and a waitlist** for people you cannot fit in yet.
-- **Price:** free until 31 March 2027. We will introduce a flat monthly plan then, with 90 days' notice. See [pricing](/pricing/).
+- **Price:** free to join, with a flat £1.50 for each card payment, or Pro at £15 a month with no MyTattoo fee per payment. See [pricing](/pricing/).
 
 **Where it falls short:** it is built for one artist managing their own books, so there are no shared studio calendars yet. There is no marketplace to bring you new clients. Reminders are by email, not text message. Clients choose from the times you offer rather than picking any open slot themselves. And it is newer than everything else here.
 
@@ -131,7 +131,7 @@ From £20 a month for one bookable calendar. Additional calendars are priced per
 
 ## Red flags
 
-- **A cut of every booking or deposit.** It grows as you get busier and punishes your best clients.
+- **A percentage of every booking or deposit.** It grows with the price of the tattoo and costs you most on your best clients.
 - **Clients must create an account to book.** Every extra step loses people who tapped your link on a phone.
 - **Fixed short slots only.** If the software cannot hold a six-hour session cleanly, it was not built for you.
 - **No way to try it with a real booking.** Test the full flow, deposit included, before you move anything.
@@ -148,13 +148,13 @@ From £20 a month for one bookable calendar. Additional calendars are priced per
 
 Choose tattoo-specific software if the admin around quoting, references, deposits and consent forms is what eats your evenings. Choose general software if your process already works and you only need a calendar and card payments. Either way, ignore marketplace features unless clients really find you through them, and work out the full cost including commission before you decide.
 
-If you are a solo artist taking bookings from Instagram, [try MyTattoo.Software](https://app.mytattoo.software/signin): it is free until 31 March 2027, and your deposits go straight to your own Stripe account.
+If you are a solo artist taking bookings from Instagram, [try MyTattoo.Software](https://app.mytattoo.software/signin): it is free to join, and your deposits go straight to your own Stripe account.
 
 ## Frequently asked questions
 
 ### What is the best tattoo booking software?
 
-It depends on how you work. For a solo artist whose clients come from Instagram and who wants nothing taken from deposits, MyTattoo.Software is free until 31 March 2027 with no commission. For a multi-artist studio that needs staff calendars, Vagaro (from £20/month) or Booksy (£40/month per staff member in the UK) are more complete. For free general-purpose booking from a large vendor, Square Appointments has a £0 plan for a single location.
+It depends on how you work. For a solo artist whose clients come from Instagram and who wants no monthly price, MyTattoo.Software is free to join and takes a flat £1.50 for each card payment. For a multi-artist studio that needs staff calendars, Vagaro (from £20/month) or Booksy (£40/month per staff member in the UK) are more complete. For free general-purpose booking from a large vendor, Square Appointments has a £0 plan for a single location.
 
 ### What are the benefits of tattoo booking software?
 
@@ -162,11 +162,11 @@ Fewer no-shows, because a deposit is taken before the time is held. Less admin, 
 
 ### How much does tattoo booking software cost in the UK?
 
-On prices checked in November 2026: Square Appointments has a £0 plan (Plus is £29/month), Fresha's Independent plan is £14.95/month, Vagaro starts at £20/month for one calendar and Booksy is £40/month for one staff member, plus VAT. MyTattoo.Software is free until 31 March 2027. Marketplace commissions often cost more than the subscription: Booksy Boost takes 30% of a new client's first visit (minimum £5) and Fresha takes 20% of a new marketplace client (minimum £4).
+On prices checked in November 2026: Square Appointments has a £0 plan (Plus is £29/month), Fresha's Independent plan is £14.95/month, Vagaro starts at £20/month for one calendar and Booksy is £40/month for one staff member, plus VAT. MyTattoo.Software is free to join, with £1.50 for each card payment or £15/month on Pro. Marketplace commissions often cost more than the subscription: Booksy Boost takes 30% of a new client's first visit (minimum £5) and Fresha takes 20% of a new marketplace client (minimum £4).
 
 ### Is there free tattoo studio software?
 
-Yes. MyTattoo.Software is free during early access, until 31 March 2027, with no subscription and no commission on deposits; paid plans will follow with 90 days' notice. Square Appointments has a permanent £0 plan for a single location. Most other platforms offer a trial rather than a free plan.
+Yes. MyTattoo.Software is free to join, with no monthly price unless you choose Pro at £15 a month. It takes a flat £1.50 for each card payment, or nothing per payment on Pro. Square Appointments has a permanent £0 plan for a single location. Most other platforms offer a trial rather than a free plan.
 
 ### What features should tattoo booking software have?
 
