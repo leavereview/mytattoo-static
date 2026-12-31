@@ -9,7 +9,7 @@ import FAQEnhanced from '../components/seo/FAQEnhanced.astro';
 const studioStats = [
   { label: 'Client Account', value: 'None needed', context: 'Clients book with just their contact details' },
   { label: 'Deposit', value: 'Required to confirm', context: 'The appointment lands on your calendar only once the deposit clears' },
-  { label: 'Platform Fee', value: '£0', context: 'You keep your deposit' },
+  { label: 'MyTattoo Fee', value: '£1.50', context: 'For each card payment. Free to join' },
   { label: 'Payments', value: 'Stripe', context: 'Card details never touch our servers' },
   { label: 'Access', value: 'Open now', context: 'Sign up yourself; we switch your booking page on after a quick check' }
 ];
@@ -47,10 +47,6 @@ const comparisonData = [
     values: [true, false]
   },
   {
-    label: '£0 Platform Fee',
-    values: [true, false]
-  },
-  {
     label: 'Instagram Bio Link',
     values: [true, false]
   },
@@ -71,7 +67,7 @@ const faqItems = [
   },
   {
     question: "How much does tattoo studio software cost?",
-    answer: "Pricing across the market varies widely depending on features and studio size. MyTattoo.Software is free while we're in early access, until 31 March 2027 — there's no platform fee, no commission, and no monthly subscription. You connect your own Stripe account, your client's deposit goes straight to you. While MyTattoo is free we cover Stripe's card fee; on the paid plan, Stripe's fee (1.5% + 20p on UK cards) will come off each deposit. Sign up at app.mytattoo.software and set up your booking page in minutes.",
+    answer: "Pricing across the market varies widely depending on features and studio size. MyTattoo.Software is free to join: a flat £1.50 for each card payment through it, or Pro at £15 a month with no MyTattoo fee per payment. You connect your own Stripe account, so your client's deposit goes straight to you. Stripe's card fee (1.5% + 20p on standard UK cards) is separate. Sign up at app.mytattoo.software and set up your booking page in minutes.",
     links: [
       { text: 'View pricing plans', url: '/pricing/' },
       { text: 'Get in touch', url: '/contact/' }
@@ -381,7 +377,7 @@ const schemaMarkup = {
           <li><strong>Built for tattoo:</strong> General booking tools handle deposits, but not reference-image intake or an 18+ consent record with ID checks.</li>
           <li><strong>Mobile-friendly:</strong> You and your clients live on phones. The software should too.</li>
           <li><strong>Deposit collection:</strong> If it doesn't collect deposits at booking, no-shows will kill you.</li>
-          <li><strong>Simple pricing:</strong> Avoid per-booking fees that punish success.</li>
+          <li><strong>Simple pricing:</strong> Know what each booking will cost you. A percentage grows with the price of the tattoo; a flat fee doesn't.</li>
           <li><strong>Clear onboarding:</strong> You should know exactly what setup involves and what support looks like before you commit.</li>
         </ul>
 
@@ -389,7 +385,7 @@ const schemaMarkup = {
 
         <ul class="space-y-2">
           <li>No deposit collection at booking</li>
-          <li>Per-booking or per-client fees</li>
+          <li>Fees that take a percentage of every tattoo</li>
           <li>No digital consent forms</li>
           <li>Can't store reference images</li>
         </ul>
@@ -403,13 +399,13 @@ const schemaMarkup = {
         <ul class="space-y-2">
           <li><strong>No deposit collection:</strong> Most free tiers can't take a deposit at booking—and a deposit is what gives a client real financial commitment to show up. Without one, a "free" tool can cost you far more in empty chairs than a paid plan ever would.</li>
           <li><strong>Client caps:</strong> Free plans frequently limit you to a handful of active clients or a small number of bookings per month, which a working studio outgrows almost immediately.</li>
-          <li><strong>Per-booking fees:</strong> Some "free" platforms earn from commissions instead—on prices checked in November 2026, Fresha takes 20% of a new marketplace client's first booking (minimum £4). On high-value tattoo sessions, that can cost more than a flat monthly plan.</li>
+          <li><strong>Commission:</strong> Some "free" platforms earn from commissions instead—on prices checked in November 2026, Fresha takes 20% of a new marketplace client's first booking (minimum £4). On high-value tattoo sessions, that can cost more than a flat monthly plan.</li>
           <li><strong>Missing essentials:</strong> Digital consent forms, reference-image storage, SMS reminders, and multi-artist calendars are typically locked behind paid tiers or absent entirely.</li>
         </ul>
 
         <p>For a hobbyist doing the occasional piece, a free tool might be enough to start. But for any studio taking real bookings, the maths rarely works: one prevented no-show usually covers a meaningful chunk of a month of proper software, and proper software protects dozens of bookings a month. That's why the lowest-risk path isn't a permanently free tool—it's software built specifically for the realities of running a tattoo studio, even if that means paying for it once you're taking real bookings.</p>
 
-        <p>MyTattoo.Software is built specifically for the independent tattoo artist — and it's free while we're in early access, until 31 March 2027, with no platform fee, no commission, and no monthly subscription. You connect your own Stripe account so your client's deposit goes straight to you. While MyTattoo is free we cover Stripe's card fee; on the paid plan, Stripe's fee (1.5% + 20p on UK cards) will come off each deposit. Sign up at app.mytattoo.software and set up your booking page in minutes.</p>
+        <p>MyTattoo.Software is built specifically for the independent tattoo artist and it's free to join, with a flat £1.50 for each card payment or Pro at £15 a month. You connect your own Stripe account so your client's deposit goes straight to you. Stripe's card fee (1.5% + 20p on standard UK cards) is separate. Sign up at app.mytattoo.software and set up your booking page in minutes.</p>
 
         <p>Related: <a href="/blog/free-tattoo-booking-app-guide/" class="text-brand-red hover:underline">Free Tattoo Booking Apps: What Works and What Doesn't</a> | <a href="/pricing/" class="text-brand-red hover:underline">See our pricing</a> | <a href="/blog/best-tattoo-studio-software/" class="text-brand-red hover:underline">Best Tattoo Studio Software Comparison</a></p>
 

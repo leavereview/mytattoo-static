@@ -19,9 +19,9 @@ const bookingStats = [
     context: 'The appointment lands on your calendar only once the deposit clears'
   },
   {
-    label: 'Platform Fee',
-    value: '£0',
-    context: 'You keep your deposit'
+    label: 'MyTattoo Fee',
+    value: '£1.50',
+    context: 'For each card payment. Free to join'
   },
   {
     label: 'Payments',
@@ -93,7 +93,7 @@ const faqItems = [
   },
   {
     question: "How much does tattoo booking software cost?",
-    answer: "Tattoo booking software typically costs £20-80 per month across the market. MyTattoo.Software is free while we're in early access, until 31 March 2027 — no platform fee, no commission, no per-booking fee and no monthly subscription right now. You connect your own Stripe account, so your client's deposit goes straight to you. While MyTattoo is free we cover Stripe's card fee; on the paid plan, Stripe's fee (1.5% + 20p on UK cards) will come off each deposit, and none of it comes to us.",
+    answer: "Tattoo booking software typically costs £20-80 per month across the market. MyTattoo.Software is free to join: a flat £1.50 for each card payment through it, or Pro at £15 a month with no MyTattoo fee per payment. You connect your own Stripe account, so your client's deposit goes straight to you. Stripe's card fee (1.5% + 20p on standard UK cards) is separate, and none of it comes to us.",
     links: [
       { text: 'Full pricing details', url: '/pricing/' },
       { text: 'Get started', url: 'https://app.mytattoo.software/signin' }
@@ -441,7 +441,7 @@ const schemaMarkup = {
         <h3 class="text-xl font-bold text-brand-navy mt-8 mb-4">What to Avoid</h3>
 
         <ul class="space-y-2">
-          <li><strong>Per-booking fees:</strong> Punishes success. Flat monthly is better.</li>
+          <li><strong>Percentage fees:</strong> The bigger the tattoo, the more you pay. A flat fee or a flat monthly price is better.</li>
           <li><strong>No deposit collection:</strong> The most important feature. Non-negotiable.</li>
           <li><strong>No confirmation emails:</strong> Clients and artists should both know where a booking stands.</li>
           <li><strong>Complicated setup:</strong> If it takes more than an hour to configure, it's too complex.</li>

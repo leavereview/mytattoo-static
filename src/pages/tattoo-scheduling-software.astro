@@ -9,7 +9,7 @@ import FAQEnhanced from '../components/seo/FAQEnhanced.astro';
 const schedulingStats = [
   { label: 'Client Account', value: 'None needed', context: 'Clients book with just their contact details' },
   { label: 'Deposit', value: 'Required to confirm', context: 'The appointment lands on your calendar only once the deposit clears' },
-  { label: 'Platform Fee', value: '£0', context: 'You keep your deposit' },
+  { label: 'MyTattoo Fee', value: '£1.50', context: 'For each card payment. Free to join' },
   { label: 'Payments', value: 'Stripe', context: 'Card details never touch our servers' },
   { label: 'Access', value: 'Open now', context: 'Sign up yourself; we switch your booking page on after a quick check' }
 ];
@@ -91,7 +91,7 @@ const faqItems = [
   },
   {
     question: "How much does tattoo scheduling software cost?",
-    answer: "Tattoo scheduling software generally runs from roughly £20-80 a month depending on features, and some platforms charge per-booking fees instead of a flat rate — worth watching, since those add up as you get busier. MyTattoo.Software is free for independent tattoo artists while we're in early access, until 31 March 2027: £0 platform fee, no commission, and no surcharge added to your client's deposit. You connect your own Stripe account and the deposit goes straight to you. While MyTattoo is free we cover Stripe's card fee; on the paid plan, Stripe's fee (1.5% + 20p on UK cards) will come off each deposit.",
+    answer: "Tattoo scheduling software generally runs from roughly £20-80 a month depending on features, and some platforms take a percentage of each booking instead, which costs more the bigger the tattoo. MyTattoo.Software is free to join: a flat £1.50 for each card payment through it, or Pro at £15 a month with no MyTattoo fee per payment. Clients pay the price you quote and nothing extra. You connect your own Stripe account and the deposit goes straight to you. Stripe's card fee (1.5% + 20p on standard UK cards) is separate.",
     links: [
       { text: 'Pricing', url: '/pricing/' },
       { text: 'Get in touch', url: '/contact/' }
@@ -379,7 +379,7 @@ const schemaMarkup = {
 
         <h3 class="text-xl font-bold text-brand-navy mt-8 mb-4">Red Flags</h3>
         <ul class="space-y-2 mb-8">
-          <li>Per-booking fees that increase with volume</li>
+          <li>Fees that take a percentage, so a bigger tattoo costs you more</li>
           <li>No mobile app or mobile-optimized interface</li>
           <li>Clunky deposit collection</li>
           <li>No automated reminders</li>

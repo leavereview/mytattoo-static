@@ -7,7 +7,7 @@ MyTattoo (MyTattoo.Software) helps independent tattoo artists turn their Instagr
 ## Key facts
 
 - Who it's for: one independent tattoo artist managing their own books. It does not offer multi-artist or shared studio calendars yet.
-- Price: free until 31 March 2027 — no subscription, no platform fee, no commission on deposits. Stripe's standard card processing fee applies. Paid plans will follow with 90 days' notice.
+- Price: free to join. A flat £1.50 for each card payment through MyTattoo ($2 in the US, €2 in the eurozone), or Pro at £15 a month ($19, €19) with no MyTattoo fee per payment. It is a flat fee, not a percentage. Stripe's card fee is separate. Clients pay the price the artist quotes and nothing extra. In the UK, the £1.50 fee starts on 5 April 2027: until then MyTattoo takes no fee and pays Stripe's card fee.
 - Payments: deposits are paid by card through Stripe into the artist's own Stripe account. The artist sets a fixed or percentage deposit. The remaining balance can be collected on the day by card link, QR code or recorded as cash. Nothing is refunded automatically; the artist decides.
 - Scheduling: the artist sets weekly hours and offers specific times; the client picks one of the offered times and pays the deposit to secure it. Clients can ask for a different time or cancel online. There is no Google Calendar sync; clients can add their appointment to their own calendar.
 - Notifications: emails at each step (new request, offer, deposit paid) and an email reminder to the client 48 hours before the appointment. No SMS/text reminders.
@@ -17,7 +17,7 @@ MyTattoo (MyTattoo.Software) helps independent tattoo artists turn their Instagr
 ## Core Pages
 
 - [Home](https://mytattoo.software/): Product overview, how the deposit-secured booking flow works, and FAQs for UK tattoo artists
-- [Pricing](https://mytattoo.software/pricing/): Free until 31 March 2027 — no platform fee, no per-booking fee, no subscription
+- [Pricing](https://mytattoo.software/pricing/): Free to join: a flat £1.50 for each card payment, or Pro at £15 a month
 - [Tattoo Studio Software](https://mytattoo.software/tattoo-studio-software/): Product overview — booking, reference intake, and deposit collection
 - [About](https://mytattoo.software/about/): Product story and the company behind it
 - [Contact](https://mytattoo.software/contact/): Ask a question
@@ -53,4 +53,4 @@ MyTattoo (MyTattoo.Software) helps independent tattoo artists turn their Instagr
 ## Legal
 
 - [Privacy Policy](https://mytattoo.software/privacy-policy/)
-- [Terms of Service](https://mytattoo.software/terms/)
+- [Terms for artists](https://app.mytattoo.software/terms/platform)

@@ -9,7 +9,7 @@ import FAQEnhanced from '../components/seo/FAQEnhanced.astro';
 const appStats = [
   { label: 'Client Account', value: 'None needed', context: 'Clients book with just their contact details' },
   { label: 'Deposit', value: 'Required to confirm', context: 'The appointment lands on your calendar only once the deposit clears' },
-  { label: 'Platform Fee', value: '£0', context: 'You keep your deposit' },
+  { label: 'MyTattoo Fee', value: '£1.50', context: 'For each card payment. Free to join' },
   { label: 'Payments', value: 'Stripe', context: 'Card details never touch our servers' },
   { label: 'Access', value: 'Open now', context: 'Sign up yourself; we switch your booking page on after a quick check' }
 ];
@@ -63,7 +63,7 @@ const comparisonData = [
 const faqItems = [
   {
     question: "What are the benefits of a tattoo booking app?",
-    answer: "For the artist: fewer no-shows because a deposit is paid before the time is held, less admin because size, placement, budget and reference images arrive in one request, bookings captured overnight and at weekends, and records kept in one place. For the client: one clear link to book from a phone, no account to create, and a confirmation and reminder by email. With MyTattoo.Software there is also no platform fee or commission, and we cover Stripe's card fee while MyTattoo is free.",
+    answer: "For the artist: fewer no-shows because a deposit is paid before the time is held, less admin because size, placement, budget and reference images arrive in one request, bookings captured overnight and at weekends, and records kept in one place. For the client: one clear link to book from a phone, no account to create, and a confirmation and reminder by email. MyTattoo.Software is free to join and takes a flat £1.50 for each card payment, not a percentage.",
     links: [
       { text: 'Compare the options', url: '/blog/best-tattoo-booking-software/' },
       { text: 'Get started', url: 'https://app.mytattoo.software/signin' }
@@ -95,7 +95,7 @@ const faqItems = [
   },
   {
     question: "How do booking apps handle deposits?",
-    answer: "Booking apps require deposits at time of booking, either as fixed amounts (£50, £100, £200) or percentages of estimated cost. Deposits are collected via integrated card payment and automatically tracked. You control refund policies: non-refundable for no-shows, refundable with X days notice, or transferable to rescheduled appointments. Requiring a deposit before a slot is confirmed gives clients real financial commitment at booking time, which is what protects your calendar from no-shows. Card processing is separate: Stripe's UK fee for standard UK cards is 1.5% + 20p (stripe.com/gb/pricing, checked November 2026); MyTattoo covers it while it is free.",
+    answer: "Booking apps require deposits at time of booking, either as fixed amounts (£50, £100, £200) or percentages of estimated cost. Deposits are collected via integrated card payment and automatically tracked. You control refund policies: non-refundable for no-shows, refundable with X days notice, or transferable to rescheduled appointments. Requiring a deposit before a slot is confirmed gives clients real financial commitment at booking time, which is what protects your calendar from no-shows. Card processing is separate: Stripe's UK fee for standard UK cards is 1.5% + 20p (stripe.com/gb/pricing, checked November 2026).",
     links: [
       { text: 'Deposit best practices', url: '/blog/tattoo-deposit-guide/' },
       { text: 'Payment processing', url: '/pricing/' }
@@ -103,7 +103,7 @@ const faqItems = [
   },
   {
     question: "How much does a tattoo booking app cost?",
-    answer: "On UK prices checked in November 2026, tattoo and salon booking software runs from a £0 plan (Square Appointments) to £40 a month for one staff member (Booksy), with Fresha at £14.95 and Vagaro from £20. MyTattoo.Software charges independent tattoo artists nothing while we're in early access—no platform fee, no commission, no per-booking fee, and no monthly subscription. You connect your own Stripe account, so a client's deposit goes straight to you. While MyTattoo is free we cover Stripe's card fee; on the paid plan, Stripe's fee (1.5% + 20p on UK cards) will come off each deposit. Watch marketplace commissions too: Booksy Boost takes 30% of a new client's first visit (minimum £5) and Fresha takes 20% of a new marketplace client (minimum £4).",
+    answer: "On UK prices checked in November 2026, tattoo and salon booking software runs from a £0 plan (Square Appointments) to £40 a month for one staff member (Booksy), with Fresha at £14.95 and Vagaro from £20. MyTattoo.Software is free to join: a flat £1.50 for each card payment through it, or Pro at £15 a month with no MyTattoo fee per payment. You connect your own Stripe account, so a client's deposit goes straight to you. Stripe's card fee (1.5% + 20p on standard UK cards) is separate. Watch marketplace commissions too: Booksy Boost takes 30% of a new client's first visit (minimum £5) and Fresha takes 20% of a new marketplace client (minimum £4).",
     links: [
       { text: 'View pricing page', url: '/pricing/' },
       { text: 'Get started', url: 'https://app.mytattoo.software/signin' }
@@ -155,7 +155,7 @@ const schemaMarkup = {
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Benefits of a Tattoo Booking App: What It Does for Artists and Clients",
-  "description": "The benefits of a tattoo booking app for artists and clients: deposits, reference intake, reminders and no commission, plus features and pricing.",
+  "description": "The benefits of a tattoo booking app for artists and clients: deposits, reference intake, reminders and a flat fee, plus features and pricing.",
   "author": {
     "@type": "Organization",
     "name": "MyTattoo.Software"
@@ -167,7 +167,7 @@ const schemaMarkup = {
 
 <BaseLayout
   title="Benefits of a Tattoo Booking App: 6 Ways It Saves You Time"
-  description="Benefits of a tattoo booking app: deposits before a slot is held, references in one request, 48-hour reminders, £0 platform fee. See all 6 and try it free."
+  description="Benefits of a tattoo booking app: deposits before a slot is held, references in one request, 48-hour reminders. See all 6. Free to join."
 >
   <script type="application/ld+json" set:html={JSON.stringify(schemaMarkup)} />
 
@@ -194,7 +194,7 @@ const schemaMarkup = {
         </p>
         <p class="text-gray-400 mb-8">Last updated: November 2026 | Reading time: 8 minutes</p>
         <div class="flex flex-col sm:flex-row gap-4">
-          <a href="https://app.mytattoo.software/signin" class="btn-primary text-lg px-8 py-4">Try it free, no commission</a>
+          <a href="https://app.mytattoo.software/signin" class="btn-primary text-lg px-8 py-4">Join free</a>
           <a href="#benefits-of-app" class="btn-secondary text-lg px-8 py-4">Read the full benefits</a>
         </div>
       </div>
@@ -210,7 +210,7 @@ const schemaMarkup = {
       <li><strong>Bookings while you sleep:</strong> enquiries sent at 11pm or on a Sunday are captured, not lost.</li>
       <li><strong>Reminders on autopilot:</strong> clients get an email 48 hours before their appointment.</li>
       <li><strong>An easier path for clients:</strong> one link, no account to create, works on a phone.</li>
-      <li><strong>No commission:</strong> a £0 platform fee with MyTattoo, so your deposits go straight to your own Stripe account (we cover Stripe's card fee while MyTattoo is free).</li>
+      <li><strong>A flat fee, not a percentage:</strong> £1.50 for each card payment with MyTattoo, and your deposits go straight to your own Stripe account (Stripe's card fee is separate).</li>
     </ul>
     <p>The <a href="#benefits-of-app">full list of benefits for artists and clients</a> is below, or <a href="https://app.mytattoo.software/signin">try MyTattoo free</a>.</p>
   </FeaturedAnswer>
@@ -414,7 +414,7 @@ const schemaMarkup = {
           <li><strong>Deposit integration:</strong> Collecting deposits should be seamless, not an afterthought</li>
           <li><strong>Image uploads:</strong> Clients need to submit reference images</li>
           <li><strong>Customizable forms:</strong> Collect the specific information you need</li>
-          <li><strong>Flat pricing:</strong> Avoid per-booking fees that punish success</li>
+          <li><strong>Flat pricing:</strong> A flat fee or a flat monthly price, not a percentage of the tattoo</li>
         </ul>
 
         <h3 class="text-xl font-bold text-brand-navy mt-8 mb-4">Red Flags</h3>
@@ -422,7 +422,7 @@ const schemaMarkup = {
           <li>No deposit collection or clunky integration</li>
           <li>No way to upload reference images</li>
           <li>Desktop-focused design that's awkward on mobile</li>
-          <li>Per-booking fees that increase with volume</li>
+          <li>Fees that take a percentage, so a bigger tattoo costs you more</li>
           <li>No automated reminders</li>
         </ul>
         <p class="text-gray-600 mb-8">
@@ -512,7 +512,7 @@ const schemaMarkup = {
 
         <h2 id="pricing" class="text-3xl font-bold text-brand-navy mt-12 mb-6">Tattoo Booking App Pricing &amp; Affordable Options</h2>
         <p class="text-lg text-gray-600 mb-6">
-          Tattoo booking app pricing generally falls into two models: a flat monthly subscription, or a "free" tool that takes a percentage of every booking. Understanding the difference is the key to keeping costs down as you get busier—because the cheapest option on day one can quietly become the most expensive once your calendar fills up.
+          Tattoo booking app pricing generally falls into two models: a flat monthly subscription, or a "free" tool that takes a percentage of every booking. A few, MyTattoo among them, take a small flat fee per card payment instead. Understanding the difference is the key to keeping costs down as you get busier—because the cheapest option on day one can quietly become the most expensive once your calendar fills up.
         </p>
         <p class="text-gray-600 mb-6">
           Here is what the main UK options charged when we checked their pricing pages in November 2026 (prices change, so check the vendor before you sign up):
@@ -526,10 +526,10 @@ const schemaMarkup = {
           The full side-by-side, with what each tool does for tattoo work, is in our <a href="/blog/best-tattoo-booking-software/" class="text-brand-red hover:underline">best tattoo booking software comparison</a>.
         </p>
         <p class="text-gray-600 mb-6">
-          The cheapest way to start is almost always a flat-rate plan with predictable monthly costs: you get full functionality, your costs stay predictable, and you avoid handing over a slice of every deposit. Watch for per-booking fees disguised as low headline pricing, "free" tiers that can't actually take deposits (the one feature that prevents no-shows), and tools that charge extra for SMS reminders.
+          The cheapest way to start is almost always a flat price you can work out in advance: a flat fee for each payment while you're quiet, or a flat monthly price once you're busy. Either way you avoid handing over a percentage of every tattoo. Watch for commission behind low headline pricing, "free" tiers that can't actually take deposits (the one feature that prevents no-shows), and tools that charge extra for SMS reminders.
         </p>
         <p class="text-gray-600 mb-8">
-          MyTattoo.Software is open to independent tattoo artists, and right now there's no platform fee at all—no commission, no per-booking fee, and no monthly subscription while we're in early access. You connect your own Stripe account, so each deposit (you set the amount, £50 by default) goes straight to you. While MyTattoo is free we cover Stripe's card fee; on the paid plan, Stripe's fee (1.5% + 20p on UK cards) will come off each deposit. You can find out more on our <a href="/pricing/" class="text-brand-red hover:underline">pricing page</a>, and model the payback against your own no-show rate with the <a href="/tattoo-studio-calculator/" class="text-brand-red hover:underline">studio revenue calculator</a>.
+          MyTattoo.Software is open to independent tattoo artists and free to join: a flat £1.50 for each card payment, or Pro at £15 a month with no MyTattoo fee per payment. You connect your own Stripe account, so each deposit (you set the amount, £50 by default) goes straight to you. Stripe's card fee (1.5% + 20p on standard UK cards) is separate. You can find out more on our <a href="/pricing/" class="text-brand-red hover:underline">pricing page</a>, and model the payback against your own no-show rate with the <a href="/tattoo-studio-calculator/" class="text-brand-red hover:underline">studio revenue calculator</a>.
         </p>
 
         <p>Related: <a href="/tattoo-studio-software/" class="text-brand-red hover:underline">Tattoo Studio Software</a> | <a href="/tattoo-booking-software/" class="text-brand-red hover:underline">Tattoo Booking Software</a> | <a href="/blog/reduce-no-shows-tattoo-studio/" class="text-brand-red hover:underline">Reducing No-Shows Guide</a></p>
@@ -550,7 +550,7 @@ const schemaMarkup = {
   <section class="section bg-gradient-to-r from-brand-red to-blood-deep text-white">
     <div class="container-custom text-center">
       <h2 class="text-3xl md:text-4xl font-bold mb-4">Get these benefits on your own booking link</h2>
-      <p class="text-xl mb-8 opacity-90">Deposits before the slot is held, references in one request, no commission. Free for independent artists until 31 March 2027.</p>
+      <p class="text-xl mb-8 opacity-90">Deposits before the slot is held, references in one request, and a flat fee instead of a percentage. Free to join for independent artists.</p>
       <a href="https://app.mytattoo.software/signin" class="btn bg-white text-brand-red hover:bg-gray-100 text-lg px-8 py-4">Try it free</a>
       <p class="text-sm mt-4 opacity-75">MyTattoo is deposit-secured booking for independent tattoo artists.</p>
     </div>
